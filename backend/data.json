@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Quadratic Formula",
+    "latex_content": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}"
+  },
+  {
+    "title": "Euler's Identity",
+    "latex_content": "e^{i\\pi} + 1 = 0"
+  },
+  {
+    "title": "Binomial Theorem",
+    "latex_content": "(x + y)^n = \\sum_{k=0}^{n} \\binom{n}{k} x^{n-k} y^k"
+  }
+]
